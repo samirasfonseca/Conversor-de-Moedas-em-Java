@@ -70,7 +70,7 @@ conversor-de-moedas/<br>
 
 1. **Clonar ou baixar o repositório**
    ```bash
-   git clone https://github.com/seuusuario/conversor-de-moedas.git
+   git clone https://github.com/samirasfonseca/conversor-de-moedas.git
    cd conversor-de-moedas/src
 
 ---
